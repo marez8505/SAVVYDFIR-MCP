@@ -1,4 +1,4 @@
-fastmcp>=2.0
+fastmcp==3.2.0
 pydantic>=2.0
 pandas>=2.0
 tabulate>=0.9
